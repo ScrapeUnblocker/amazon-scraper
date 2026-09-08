@@ -106,7 +106,7 @@ make run       # sample search
 Amazon actively blocks scrapers (rate limits, CAPTCHAs, bot detection).
 ScrapeUnblocker handles the anti-bot layer, browser rendering, and proxies, so
 you get clean data instead of a "Robot Check" page. See the
-[docs](https://developers.scrapeunblocker.com/?utm_source=github&utm_medium=integration&utm_campaign=example-repos).
+[docs](https://docs.scrapeunblocker.com/?utm_source=github&utm_medium=integration&utm_campaign=example-repos).
 
 ## License
 
