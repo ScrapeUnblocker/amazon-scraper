@@ -1,7 +1,7 @@
 # Amazon Scraper
 
 ![CI](https://github.com/ScrapeUnblocker/amazon-scraper/actions/workflows/ci.yml/badge.svg)
-![Python](https://img.shields.io/badge/python-3.9%2B-blue)
+![Python](https://img.shields.io/badge/python-3.11%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
 Scrape Amazon **search results** and **product data** as clean JSON - no blocks,
@@ -11,6 +11,8 @@ anti-bot API, which renders the page behind Amazon's protection and returns
 structured fields for you.
 
 Works across **20 Amazon marketplaces** (`.com`, `.co.uk`, `.de`, `.fr`, `.co.jp`, ...).
+
+Want price-drop alerts for a watchlist on a schedule, sent to Slack, Discord, Telegram or a webhook? See [amazon-price-drop-alerts](https://github.com/ScrapeUnblocker/amazon-price-drop-alerts).
 
 ## Features
 

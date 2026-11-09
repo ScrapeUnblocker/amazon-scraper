@@ -7,7 +7,7 @@ name = "amazon-scraper"
 version = "1.0.0"
 description = "Scrape Amazon search results and product data as clean JSON, unblocked, via the ScrapeUnblocker API."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.11"
 license = { text = "MIT" }
 authors = [{ name = "ScrapeUnblocker" }]
 keywords = ["amazon", "scraper", "web-scraping", "scrapeunblocker", "amazon-api"]
@@ -16,7 +16,7 @@ classifiers = [
     "License :: OSI Approved :: MIT License",
     "Topic :: Internet :: WWW/HTTP :: Indexing/Search",
 ]
-dependencies = ["scrapeunblocker>=0.2.0"]
+dependencies = ["scrapeunblocker>=0.18,<1"]
 
 [project.urls]
 Homepage = "https://scrapeunblocker.com/?utm_source=github&utm_medium=integration&utm_campaign=example-repos"
@@ -33,7 +33,7 @@ where = ["src"]
 
 [tool.ruff]
 line-length = 100
-target-version = "py39"
+target-version = "py311"
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B"]

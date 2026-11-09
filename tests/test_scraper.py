@@ -3,6 +3,7 @@
 These mock the ScrapeUnblocker client, so they run offline and never spend API
 credit - they check our retry + shaping logic, not the live API.
 """
+
 from unittest.mock import MagicMock
 
 import pytest

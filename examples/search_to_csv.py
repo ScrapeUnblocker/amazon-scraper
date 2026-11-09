@@ -1,8 +1,9 @@
 """Search Amazon and export the results to a CSV file.
 
-    export SCRAPEUNBLOCKER_KEY=your_key_here
-    python examples/search_to_csv.py
+export SCRAPEUNBLOCKER_KEY=your_key_here
+python examples/search_to_csv.py
 """
+
 import csv
 
 from amazon_scraper import AmazonScraper

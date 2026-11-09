@@ -3,6 +3,7 @@
 Scrape Amazon search results and product data as clean JSON, without getting
 blocked. See https://scrapeunblocker.com for an API key.
 """
+
 from .scraper import AmazonScraper, product, search
 
 __all__ = ["AmazonScraper", "search", "product"]

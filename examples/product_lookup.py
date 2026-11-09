@@ -1,8 +1,9 @@
 """Look up a single Amazon product by ASIN.
 
-    export SCRAPEUNBLOCKER_KEY=your_key_here
-    python examples/product_lookup.py
+export SCRAPEUNBLOCKER_KEY=your_key_here
+python examples/product_lookup.py
 """
+
 from amazon_scraper import AmazonScraper
 
 

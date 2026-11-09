@@ -1,8 +1,9 @@
 """Search Amazon and print the results as JSON.
 
-    export SCRAPEUNBLOCKER_KEY=your_key_here
-    python examples/search_to_json.py
+export SCRAPEUNBLOCKER_KEY=your_key_here
+python examples/search_to_json.py
 """
+
 import json
 
 from amazon_scraper import AmazonScraper

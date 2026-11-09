@@ -1,8 +1,10 @@
 """Core Amazon scraping logic on top of the ScrapeUnblocker API."""
+
 from __future__ import annotations
 
 import time
-from typing import Any, Callable
+from collections.abc import Callable
+from typing import Any
 
 from scrapeunblocker import Client, ServerError
 
@@ -58,7 +60,7 @@ class AmazonScraper:
     ) -> dict:
         """Search Amazon and return the result cards as JSON.
 
-        sort: featured | price_asc | price_desc | reviews | newest
+        sort: featured | price_asc | price_desc | avg_review | newest
         """
         data = self._retry(
             lambda: self._client.amazon_search(

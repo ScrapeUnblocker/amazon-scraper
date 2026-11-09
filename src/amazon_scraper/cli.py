@@ -1,8 +1,9 @@
 """Command-line interface for the Amazon scraper.
 
-    amazon-scraper search "wireless headphones" --sort price_asc --out results.json
-    amazon-scraper product B08N5WRWNW --marketplace amazon.com
+amazon-scraper search "wireless headphones" --sort price_asc --out results.json
+amazon-scraper product B08N5WRWNW --marketplace amazon.com
 """
+
 from __future__ import annotations
 
 import argparse
@@ -16,9 +17,7 @@ from .scraper import AmazonScraper
 
 def _require_key() -> None:
     if not os.environ.get("SCRAPEUNBLOCKER_KEY"):
-        sys.exit(
-            "Set SCRAPEUNBLOCKER_KEY (get a free key at https://app.scrapeunblocker.com)"
-        )
+        sys.exit("Set SCRAPEUNBLOCKER_KEY (get a free key at https://app.scrapeunblocker.com)")
 
 
 def _write(data: dict, out: str | None) -> None:
@@ -71,7 +70,7 @@ def build_parser() -> argparse.ArgumentParser:
     s.add_argument(
         "--sort",
         default="featured",
-        help="featured | price_asc | price_desc | reviews | newest",
+        help="featured | price_asc | price_desc | avg_review | newest",
     )
     s.add_argument("--min-price", dest="min_price", type=float, default=None)
     s.add_argument("--max-price", dest="max_price", type=float, default=None)
